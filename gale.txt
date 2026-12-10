@@ -49,6 +49,11 @@ NeverProxy tcpr.petersons.com
 NeverProxy sso.connect.pingidentity.com
 AnonymousURL -*
 
+# Additional hosts to resolve needhost errors per ralight 2026-12-10
+HJ https://infotrac.gale.com
+HJ http://find.galegroup.com
+HJ https://find.gale.com
+
 # Lines below support Legacy Gale/Infotrac/PowerSearch Databases which operate on the galegroup domain. 
 HJ auth.go.galegroup.com
 HJ bi.galegroup.com
